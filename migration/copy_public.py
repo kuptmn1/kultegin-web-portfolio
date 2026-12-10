@@ -32,6 +32,11 @@ for key, (slug, title, subtitle) in labels.items():
             raise ValueError("Unsafe path")
         if not re.fullmatch(r"[0-9a-f]{64}", item["h"]) or not 0 < item["s"] < 100_000_000:
             raise ValueError("Invalid inventory entry")
+        original = root / key / p
+        if original.is_file():
+            data = original.read_bytes()
+            if len(data) == item["s"] and hashlib.sha256(data).hexdigest() == item["h"]:
+                return None
         rel = urllib.parse.quote(str(p), safe="/")
         candidates = [origin+rel] + ([origin] if p.as_posix() == "index.html" else [])
         for url in candidates:
