@@ -25,6 +25,7 @@ jobs:
           test -s "$RUNNER_TEMP/portfolio/burana-tour/index.html"
           cp portfolio-index.html "$RUNNER_TEMP/portfolio/index.html"
           touch "$RUNNER_TEMP/portfolio/.nojekyll"
+          python3 migration/copy_public.py "$RUNNER_TEMP/portfolio"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -35,11 +36,11 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          if ! git ls-remote --exit-code --heads origin refs/heads/portfolio-files >/dev/null; then
-            git checkout --orphan portfolio-files
-            git rm -rf --ignore-unmatch .
-            cp -a "$RUNNER_TEMP/portfolio/." .
-            git add .
-            git commit -m 'Add public Burana Mall website files'
+          git fetch origin portfolio-files
+          git switch -C portfolio-files FETCH_HEAD
+          cp -a "$RUNNER_TEMP/portfolio/." .
+          git add .
+          if ! git diff --cached --quiet; then
+            git commit -m 'Add byte-verified public website snapshots'
             git push origin portfolio-files
           fi
