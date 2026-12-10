@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#141b16">
+<meta name="description" content="KÜLTEGIN — студия маркетинга, продакшена и дизайна из Кыргызстана. Видео, SMM, дизайн, реклама и сайты для бизнеса.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KÜLTEGIN — маркетинг и продакшен">
+<meta property="og:description" content="Кто мы, что делаем и какие проекты можно посмотреть.">
+<meta property="og:image" content="https://kuptmn1.github.io/kultegin-web-portfolio/kicb/assets/gallery/kultegin-03.webp">
+<meta property="og:url" content="https://kuptmn1.github.io/kultegin-web-portfolio/">
+<title>KÜLTEGIN — студия маркетинга и продакшена</title>
+<style>
+@font-face{font-family:Geist;src:url('kicb/assets/fonts/geist-cyrillic-wght-normal.woff2') format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0400-045F,U+0490-0493,U+04B0-04B1,U+2116}
+@font-face{font-family:Geist;src:url('kicb/assets/fonts/geist-latin-wght-normal.woff2') format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+:root{--ink:#141b16;--dark:#171f19;--paper:#f6f2e8;--soft:#cfccbe;--acid:#dffe94;--quiet:#585e53;--line:#d4d2c3;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.55 Geist,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}a:focus-visible,video:focus-visible{outline:2px solid #8aaf22;outline-offset:5px}img,video{display:block;width:100%}
+h1,h2,h3,p{margin:0}ul{list-style:none;margin:0;padding:0}.shell{width:min(1260px,calc(100% - 72px));margin-inline:auto}
+.skip{position:absolute;top:10px;left:-1000px;background:var(--acid);color:var(--ink);z-index:5;padding:12px}.skip:focus{left:12px}
+.dark{background:var(--dark);color:var(--paper)}.top{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:26px;padding-bottom:26px}
+.brand{font-size:1.24rem;letter-spacing:.13em;font-weight:850;white-space:nowrap}.top nav{display:flex;align-items:center;justify-content:flex-end;gap:clamp(15px,3vw,36px);font-size:.91rem;line-height:1.1}
+.top nav a{padding:9px 0}.top nav a:hover{color:var(--acid)}.top nav a:last-child{color:var(--acid)}
+.kicker{font-size:.75rem;text-transform:uppercase;letter-spacing:.16em;font-weight:750;line-height:1.4}.dark .kicker{color:var(--acid)}
+.hero{display:grid;grid-template-columns:1fr .88fr;align-items:center;gap:clamp(22px,5vw,78px);padding-top:clamp(38px,7.1vw,108px);padding-bottom:clamp(56px,8vw,120px)}
+.hero h1{font-size:clamp(48px,6.2vw,106px);letter-spacing:-.07em;line-height:.96;margin:19px 0 24px;max-width:850px}.hero h1 em{color:var(--acid);font-style:normal}
+.hero .lead{font-size:clamp(17px,1.8vw,22px);color:var(--soft);max-width:32ch}.actions{display:flex;align-items:center;gap:18px 25px;flex-wrap:wrap;margin-top:27px}
+.pill{background:var(--acid);color:var(--ink);border-radius:100px;display:inline-flex;align-items:center;gap:12px;padding:8px 8px 8px 19px;min-height:46px;font-weight:720;line-height:1.2;transition:background .25s var(--ease),transform .25s var(--ease)}
+.pill:hover{background:#ebffc0;transform:translateY(-2px)}.pill span{display:grid;place-items:center;border-radius:50%;width:30px;height:30px;background:#1c2915;color:#edffc8}
+.hero figure{margin:0;padding:9px;background:#e7f2df10;border:1px solid #e7f2df20;border-radius:14px}.hero img{object-fit:cover;aspect-ratio:1.16;border-radius:8px;object-position:50% 48%;background:#3f4a43}.hero figcaption{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 5px 4px;color:var(--soft);font-size:.72rem;letter-spacing:.065em;text-transform:uppercase}.hero figcaption span:first-child{color:var(--acid)}
+.section{padding-block:clamp(58px,8.4vw,122px)}.heading{display:grid;grid-template-columns:1fr .65fr;align-items:end;gap:22px;margin-bottom:clamp(24px,4vw,50px)}.heading .kicker{margin-bottom:10px}
+h2{font-size:clamp(35px,5vw,76px);font-weight:740;line-height:1;letter-spacing:-.06em}.heading .intro{color:var(--quiet);max-width:40ch;font-size:clamp(16px,1.45vw,19px)}.dark .intro{color:var(--soft)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:28px 70px;border-bottom:1px solid var(--line);margin-bottom:clamp(36px,6vw,82px);padding-bottom:clamp(28px,5vw,65px)}
+.about .kicker{margin-bottom:16px}.about .story{font-size:clamp(18px,2.05vw,25px);line-height:1.48;color:#3c473e;align-self:end;max-width:38ch}
+.services{display:grid;gap:0}.services li{display:grid;grid-template-columns:45px minmax(160px,.8fr) 1fr;gap:12px 24px;align-items:baseline;padding:23px 0;border-bottom:1px solid var(--line)}
+.services li:first-child{border-top:1px solid var(--line)}.index{font-variant-numeric:tabular-nums;letter-spacing:.12em;font-size:.78rem;font-weight:700;color:var(--quiet)}.services h3{font-size:clamp(19px,2.35vw,28px);letter-spacing:-.04em;line-height:1.15}.services p{color:var(--quiet);max-width:57ch}
+.videos{display:grid;grid-template-columns:1.55fr .79fr .79fr;gap:clamp(10px,2vw,22px);align-items:stretch}
+.film{min-width:0;border-radius:14px;padding:8px;background:#ecf3dd0b;border:1px solid #ecf3dd1d}
+.film video{aspect-ratio:1.58;object-fit:contain;border-radius:8px;background:#0d120e}.film.vertical video{aspect-ratio:.8}.film.wide video{aspect-ratio:1.58;height:100%;max-height:350px}.film .meta{padding:12px 6px 7px}.film strong{display:block;font-size:clamp(16px,1.65vw,21px);line-height:1.15}.film small{color:var(--soft);display:block;margin-top:5px}
+.cases{display:grid;grid-template-columns:1fr 1fr;gap:23px 46px}.case{min-width:0;display:flex;flex-direction:column;gap:11px;border-top:1px solid var(--line);padding:18px 0 21px}.case .kicker{color:var(--quiet);font-size:.71rem}.case h3{font-size:clamp(27px,3.55vw,49px);letter-spacing:-.055em;line-height:1.03}.case p{color:var(--quiet);max-width:44ch;flex:1}
+.case-links{display:flex;align-items:center;flex-wrap:wrap;gap:8px 19px;margin-top:2px}.textlink{display:inline-flex;align-items:center;gap:7px;font-weight:720;text-decoration:underline;text-underline-offset:4px;min-height:37px}.textlink:hover{color:#495c2d}
+.client-cta{margin-top:24px}.client-cta .pill{background:var(--ink);color:var(--paper)}.client-cta .pill span{color:var(--ink);background:var(--acid)}
+.demo{background:#e9eadc}.demos{border-top:1px solid #bcc1ad;display:grid;grid-template-columns:1fr 1fr;gap:0 34px}.demos a{display:grid;grid-template-columns:1fr auto;gap:4px 14px;padding:20px 0;border-bottom:1px solid #bcc1ad}.demos a:hover{color:#4f652d}.demos strong{font-size:1.12rem}.demos small{grid-column:1;color:var(--quiet)}.demos span{grid-column:2;grid-row:1 / 3;align-self:center}
+.closing{display:grid;grid-template-columns:1fr .6fr;gap:23px 48px;align-items:end}.closing h2{margin-top:12px;max-width:17ch}.closing p:not(.kicker){color:var(--soft);max-width:40ch;margin-bottom:16px}
+.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:21px 28px;border-top:1px solid #ffffff2c;color:var(--soft);font-size:.83rem}.foot a:hover{color:var(--acid)}
+@media(max-width:880px){.shell{width:calc(100% - 44px)}.hero{grid-template-columns:1fr .75fr}.hero h1{font-size:clamp(45px,7.35vw,72px)}.videos{grid-template-columns:1fr 1fr}.film.wide{grid-column:1/-1}.film.wide video{height:auto;max-height:none}}
+@media(max-width:640px){.shell{width:calc(100% - 32px)}.top{gap:8px 22px;flex-wrap:wrap;padding-block:18px}.top nav{gap:19px;font-size:.83rem}.top nav a{min-height:38px}.hero,.heading,.about,.demos,.cases,.closing{grid-template-columns:1fr}.hero{gap:28px;padding-top:28px}.hero h1{font-size:clamp(40px,12vw,69px);margin-block:14px 18px}.hero img{aspect-ratio:1.48}.hero figcaption{font-size:.68rem}.actions{margin-top:20px}.about,.heading{gap:14px}.services li{grid-template-columns:29px 1fr;gap:7px 12px;padding-block:16px}.services li p{grid-column:2}.cases{gap:10px}.closing .pill{width:fit-content}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">К содержанию</a>
+<div class="dark">
+<header class="shell top"><a class="brand" href="#top" aria-label="KÜLTEGIN, к началу">KÜLTEGIN</a><nav aria-label="Разделы сайта"><a href="#about">О нас</a><a href="#work">Работы</a><a href="#contact">Связаться</a></nav></header>
+<main id="main">
+<section class="shell hero" aria-labelledby="hero-title">
+<div><p class="kicker">Маркетинг · Продакшен · Дизайн</p><h1 id="hero-title">Контент, дизайн и&nbsp;сайты <em>для бизнеса</em></h1>
+<p class="lead">KÜLTEGIN — студия из Кыргызстана. Придумываем, снимаем и оформляем контент, запускаем рекламу и создаём интерактивные сайты.</p>
+<div class="actions"><a class="pill" href="#work">Смотреть работы <span aria-hidden="true">↗</span></a><a class="textlink" href="#services">Наши услуги</a></div></div>
+<figure><img src="kicb/assets/gallery/kultegin-03.webp" alt="Герой в национальной одежде с беркутом на фоне гор" width="1280" height="720" fetchpriority="high"><figcaption><span>Кадр из видеопортфолио</span><span>Кыргызстан в образах</span></figcaption></figure>
+</section>
+</div>
+<section class="section shell" id="about">
+<div class="about"><div><p class="kicker">01 / О студии</p><h2>От идеи до выпуска</h2></div><p class="story">У нас в одной команде маркетолог, дизайнеры, оператор, фотограф, монтажёр и специалисты по SMM и рекламе. Можно поручить нам одно видео или весь выпуск контента: от сценариев и съёмок до публикаций и запуска объявлений.</p></div>
+<div class="heading" id="services"><div><h2>Что делаем</h2></div></div>
+<ul class="services"><li><span class="index" aria-hidden="true">01</span><h3>Стратегия и SMM</h3><p>Разбираем продукт и аудиторию, находим темы и форматы, собираем контент-план и ведём соцсети</p></li><li><span class="index" aria-hidden="true">02</span><h3>Фото и видео</h3><p>Пишем сценарии, снимаем и монтируем рекламные ролики, репортажи с мероприятий и вертикальные видео</p></li><li><span class="index" aria-hidden="true">03</span><h3>Дизайн и моушн</h3><p>Создаём визуальный стиль для контента, оформляем сторис, карусели и презентации, анимируем графику</p></li><li><span class="index" aria-hidden="true">04</span><h3>Таргетированная реклама</h3><p>Готовим объявления под конкретное предложение, запускаем рекламу и проверяем, какие креативы срабатывают</p></li><li><span class="index" aria-hidden="true">05</span><h3>Сайты и интерактив</h3><p>Делаем лендинги, каталоги, виртуальные экскурсии и интерактивные коммерческие предложения</p></li></ul>
+</section>
+<section class="section dark" id="work"><div class="shell">
+<div class="heading"><div><p class="kicker">02 / Видеопортфолио</p><h2>Работы в кадре</h2></div><p class="intro">Три разных формата: имиджевый ролик, репортаж и съёмка объекта.</p></div>
+<div class="videos"><article class="film wide"><video controls playsinline preload="none" poster="kicb/assets/gallery/kultegin-03.webp" aria-label="Кыргызстан в образах"><source src="kicb/assets/gallery/kultegin-03.mp4" type="video/mp4"><a href="kicb/assets/gallery/kultegin-03.mp4">Смотреть видео</a></video><div class="meta"><strong>Кыргызстан в образах</strong><small>Имиджевое видео</small></div></article><article class="film vertical"><video controls playsinline preload="none" poster="kicb/assets/gallery/kultegin-01.webp" aria-label="Деловое событие"><source src="kicb/assets/gallery/kultegin-01.mp4" type="video/mp4"><a href="kicb/assets/gallery/kultegin-01.mp4">Смотреть видео</a></video><div class="meta"><strong>Деловое событие</strong><small>Репортаж</small></div></article><article class="film vertical"><video controls playsinline preload="none" poster="kicb/assets/gallery/kultegin-08.webp" aria-label="Ход строительства"><source src="kicb/assets/gallery/kultegin-08.mp4" type="video/mp4"><a href="kicb/assets/gallery/kultegin-08.mp4">Смотреть видео</a></video><div class="meta"><strong>Ход строительства</strong><small>Съёмка объекта</small></div></article></div>
+</div></section>
+<section class="section shell" id="cases"><div class="heading"><div><p class="kicker">03 / Клиентские проекты</p><h2>Избранные кейсы</h2></div><p class="intro">Рядом с каждым проектом есть ссылка на работу или на страницу клиента.</p></div>
+<div class="cases"><article class="case"><p class="kicker">Мероприятия</p><h3>Event M</h3><p>Рилсы и сторис: показываем масштаб события, оформление и работу организаторов</p><div class="case-links"><a class="textlink" href="https://www.instagram.com/reel/Dfcs-Amo2BE/">Смотреть рилс <span aria-hidden="true">↗</span></a></div></article><article class="case"><p class="kicker">Продукты и розница</p><h3>АРТО</h3><p>Продуктовый контент и оптовый каталог с 3D-упаковкой</p><div class="case-links"><a class="textlink" href="arto-catalog/">Открыть каталог <span aria-hidden="true">↗</span></a><a class="textlink" href="https://www.instagram.com/artotrade/">Instagram АРТО <span aria-hidden="true">↗</span></a></div></article><article class="case"><p class="kicker">Коммерческая недвижимость</p><h3>Burana Mall</h3><p>Архитектурная прогулка и 360°-тур по будущему торговому центру</p><div class="case-links"><a class="textlink" href="burana-tour/">Смотреть прогулку <span aria-hidden="true">↗</span></a><a class="textlink" href="burana-journey/">Открыть 360°-тур <span aria-hidden="true">↗</span></a></div></article><article class="case"><p class="kicker">Недвижимость</p><h3>ЛАЗУРИТ</h3><p>Контент о жизни у озера, архитектуре и ходе строительства</p><div class="case-links"><a class="textlink" href="https://www.instagram.com/lazurite.kg/">Страница проекта <span aria-hidden="true">↗</span></a></div></article><article class="case"><p class="kicker">Спортивная одежда</p><h3>BIGSER SPORT</h3><p>Съёмки коллекций и короткие ролики о людях в спорте</p><div class="case-links"><a class="textlink" href="https://www.instagram.com/bigser_sport/">Страница бренда <span aria-hidden="true">↗</span></a></div></article><article class="case"><p class="kicker">Недвижимость</p><h3>QANAT Real Estate</h3><p>Контент по Royal Central Park: планировки и вопросы покупателей</p><div class="case-links"><a class="textlink" href="https://www.instagram.com/qanat_realestate/">Страница агентства <span aria-hidden="true">↗</span></a></div></article></div>
+<div class="client-cta"><a class="pill" href="instagram/">Instagram-страницы клиентов <span aria-hidden="true">↗</span></a></div>
+</section>
+<section class="section demo" id="digital"><div class="shell"><div class="heading"><div><p class="kicker">04 / Digital</p><h2>Интерактивные демо</h2></div><p class="intro">Коммерческие предложения и игровые прототипы, которые можно открыть прямо в браузере.</p></div>
+<div class="demos"><a href="https://kuptmn1.github.io/kultegin-optima/"><strong>Оптима Банк</strong><small>Интерактивное коммерческое предложение</small><span aria-hidden="true">↗</span></a><a href="kicb/"><strong>KICB</strong><small>Интерактивное коммерческое предложение</small><span aria-hidden="true">↗</span></a><a href="https://kuptmn1.github.io/Kutman/put-geroya/"><strong>Путь героя · Зимний склад</strong><small>Интерактивная игра</small><span aria-hidden="true">↗</span></a><a href="hero-million/prototype.html"><strong>Путь героя · Первый миллион</strong><small>Прототип бизнес-симулятора</small><span aria-hidden="true">↗</span></a></div></div></section>
+<section class="dark section" id="contact"><div class="shell closing"><div><p class="kicker">05 / Контакты</p><h2>Обсудим ваш проект</h2></div><div><p>Расскажите, что нужно подготовить, для кого и к какой дате. Подскажем, какой формат подойдёт.</p><a class="pill" href="https://wa.me/996555797767">Написать Нурлану в WhatsApp <span aria-hidden="true">↗</span></a></div></div></section>
+</main>
+<footer class="dark"><div class="shell foot"><span>KÜLTEGIN · Кыргызстан</span><a href="#top">Наверх ↑</a></div></footer>
+</body>
+</html>
