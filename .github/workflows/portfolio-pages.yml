@@ -16,32 +16,30 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Verify and unpack portfolio
+      - name: Prepare static site
         run: |
-          cat portfolio.part-{00,01,02,03,04,05,06} > "$RUNNER_TEMP/portfolio.tar.gz"
-          echo "5e0bb68343601a82e630737c2f02b795aeb1593d3c0bb79d36352e6a07bd921b  $RUNNER_TEMP/portfolio.tar.gz" | sha256sum -c
-          mkdir "$RUNNER_TEMP/portfolio"
-          tar -xzf "$RUNNER_TEMP/portfolio.tar.gz" -C "$RUNNER_TEMP/portfolio"
-          for app in arto-catalog burana-tour burana-journey hero-million hero-winter; do
-            test -s "$RUNNER_TEMP/portfolio/demo/$app/index.html"
-          done
+          set -e
+          printf '%s  %s\n' 37a3e2b0c531255f81886c31c398eb1e2379b763f0505eb2bffc4a1c46fe46ed burana-tour.tar.gz | sha256sum -c
+          mkdir -p "$RUNNER_TEMP/portfolio"
+          tar -xzf burana-tour.tar.gz -C "$RUNNER_TEMP/portfolio"
+          test -s "$RUNNER_TEMP/portfolio/burana-tour/index.html"
+          cp portfolio-index.html "$RUNNER_TEMP/portfolio/index.html"
+          touch "$RUNNER_TEMP/portfolio/.nojekyll"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: ${{ runner.temp }}/portfolio/demo
-      - name: Publish browsable source snapshots
+          path: ${{ runner.temp }}/portfolio
+      - uses: actions/deploy-pages@v4
+        id: deploy
+      - name: Save browsable website files
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          if git ls-remote --exit-code --heads origin refs/heads/portfolio-files >/dev/null; then
-            echo 'Source snapshots already published'
-          else
+          if ! git ls-remote --exit-code --heads origin refs/heads/portfolio-files >/dev/null; then
             git checkout --orphan portfolio-files
-            git rm -rf .
+            git rm -rf --ignore-unmatch .
             cp -a "$RUNNER_TEMP/portfolio/." .
-            git add demo projects
-            git commit -m 'Add five website snapshots and public demo files'
+            git add .
+            git commit -m 'Add public Burana Mall website files'
             git push origin portfolio-files
           fi
-      - uses: actions/deploy-pages@v4
-        id: deploy
