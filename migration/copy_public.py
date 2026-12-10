@@ -89,7 +89,7 @@ kicb = pathlib.Path("migration/kicb-pages.b64")
 if kicb.is_file():
     try:
         media_source = base64.b64decode(kicb.read_bytes(), validate=True)
-        if hashlib.sha256(media_source).hexdigest() != "082ea244d9b658ef2b5197462a46f4e41ff3ec00951cda429b15bb8faba1bde1":
+        if hashlib.sha256(media_source).hexdigest() != "345a85aef72f3b0063b397bdb1727b823bd4bf2d0869003e045d3ed767196584":
             raise ValueError("Unexpected KICB source archive")
         with tempfile.TemporaryDirectory() as scratch:
             with tarfile.open(fileobj=io.BytesIO(media_source), mode="r:gz") as archive:
