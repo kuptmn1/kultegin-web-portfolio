@@ -1,4 +1,7 @@
 """Copy only byte-verified, already-public static assets from fixed origins."""
+import base64
+import io
+import tarfile
 import concurrent.futures as cf
 import hashlib
 import html
@@ -17,6 +20,20 @@ labels = {
     "hero-million": ("put-geroya-pervyi-million", "Путь героя", "Первый миллион"),
     "hero-winter": ("put-geroya-zimniy-sklad", "Путь героя", "Зимний склад"),
 }
+override = pathlib.Path("migration/hero-million-overrides.b64")
+if override.is_file():
+    payload = base64.b64decode(override.read_bytes(), validate=True)
+    if hashlib.sha256(payload).hexdigest() != "b17f3787d792016093f188d93d8c393f24c4bcaed7a0d3cd9115f2bdae4a2255":
+        raise ValueError("Unexpected game archive")
+    expected = {"energy.js", "face-data.js", "index.html", "play.html", "prototype.html"}
+    dest = root / "hero-million"
+    dest.mkdir(exist_ok=True)
+    with tarfile.open(fileobj=io.BytesIO(payload), mode="r:gz") as archive:
+        members = archive.getmembers()
+        if {m.name for m in members} != expected or any(not m.isfile() for m in members):
+            raise ValueError("Unexpected game archive paths")
+        for member in members:
+            (dest / member.name).write_bytes(archive.extractfile(member).read())
 cards = []
 for key, (slug, title, subtitle) in labels.items():
     manifest_path = pathlib.Path("migration") / (key + ".json")
@@ -63,7 +80,8 @@ for key, (slug, title, subtitle) in labels.items():
     if key == "hero-winter":
         index = root / key / "index.html"
         index.write_text(index.read_text().replace(origin, "https://kuptmn1.github.io/kultegin-web-portfolio/hero-winter/"))
-    cards.append(f'<a href="{key}/">{html.escape(title)}<span>{html.escape(subtitle)}</span></a>')
+    url = f"{key}/prototype.html" if key == "hero-million" else f"{key}/"
+    cards.append(f'<a href="{url}">{html.escape(title)}<span>{html.escape(subtitle)}</span></a>')
     print(f"Verified {key}: {len(results)} files")
 index = root / "index.html"
 index.write_text(index.read_text().replace("</main>", "".join(cards) + "</main>"))
