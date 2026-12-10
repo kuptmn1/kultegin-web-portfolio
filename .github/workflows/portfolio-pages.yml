@@ -25,6 +25,9 @@ jobs:
           test -s "$RUNNER_TEMP/portfolio/burana-tour/index.html"
           cp portfolio-index.html "$RUNNER_TEMP/portfolio/index.html"
           touch "$RUNNER_TEMP/portfolio/.nojekyll"
+          base64 -d migration/catalog-overrides.b64 > "$RUNNER_TEMP/catalog-overrides.tgz"
+          printf '%s  %s\n' f35bbb59537b0421769f01c4b8b7cc069826c6d8dad8a7faff87090200bb861b "$RUNNER_TEMP/catalog-overrides.tgz" | sha256sum -c
+          tar -xzf "$RUNNER_TEMP/catalog-overrides.tgz" -C "$RUNNER_TEMP/portfolio"
           python3 migration/copy_public.py "$RUNNER_TEMP/portfolio"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
