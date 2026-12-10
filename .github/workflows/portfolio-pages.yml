@@ -1,6 +1,11 @@
 name: Publish website portfolio
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'instagram/**'
+      - '.github/workflows/portfolio-pages.yml'
 permissions:
   contents: write
   pages: write
@@ -17,6 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Prepare static site
+        if: github.event_name != 'push'
         run: |
           set -e
           printf '%s  %s\n' 37a3e2b0c531255f81886c31c398eb1e2379b763f0505eb2bffc4a1c46fe46ed burana-tour.tar.gz | sha256sum -c
@@ -29,6 +35,26 @@ jobs:
           printf '%s  %s\n' f35bbb59537b0421769f01c4b8b7cc069826c6d8dad8a7faff87090200bb861b "$RUNNER_TEMP/catalog-overrides.tgz" | sha256sum -c
           tar -xzf "$RUNNER_TEMP/catalog-overrides.tgz" -C "$RUNNER_TEMP/portfolio"
           python3 migration/copy_public.py "$RUNNER_TEMP/portfolio"
+      - name: Reuse published website files for social link updates
+        if: github.event_name == 'push'
+        run: |
+          git fetch origin portfolio-files
+          mkdir -p "$RUNNER_TEMP/portfolio"
+          git archive FETCH_HEAD | tar -xf - -C "$RUNNER_TEMP/portfolio"
+      - name: Add the shareable Instagram page
+        run: |
+          root="$RUNNER_TEMP/portfolio"
+          install -Dm644 instagram/index.html "$root/instagram/index.html"
+          python3 - "$root/index.html" <<'PY'
+          import pathlib
+          import sys
+          path = pathlib.Path(sys.argv[1])
+          original = path.read_text()
+          link = '<a href="instagram/">Клиенты в Instagram<span>Пять страниц проектов и брендов</span></a>'
+          if link not in original:
+              assert "</main>" in original
+              path.write_text(original.replace("</main>", link + "</main>", 1))
+          PY
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
