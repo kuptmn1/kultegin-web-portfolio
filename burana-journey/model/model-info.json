@@ -1,0 +1,14 @@
+{
+  "units": "metres",
+  "source": "Architectural PDF + facade/interior visual references",
+  "aboveGroundFloors": 5,
+  "clearCeilingHeight": 4.5,
+  "floorPitch": 5.1,
+  "assumptions": "0.6m structural/services zone; facade elevations inferred; service wing and 611 subdivisions conceptual",
+  "stats": {
+    "rooms": 336,
+    "boutiques": 611,
+    "escalators": 8,
+    "triangles": 316817
+  }
+}

@@ -1,0 +1,1459 @@
+{
+  "brands": [
+    {
+      "id": "arto",
+      "name": "АРТО",
+      "search": "арто плюс arto"
+    },
+    {
+      "id": "libella",
+      "name": "Libella",
+      "search": "либелла либела libello"
+    },
+    {
+      "id": "vladkon",
+      "name": "Владкон",
+      "search": "vladkon влад кон"
+    },
+    {
+      "id": "proshu",
+      "name": "Прошу к столу!",
+      "search": "proshu k stolu"
+    },
+    {
+      "id": "bucheron",
+      "name": "BUCHERON",
+      "search": "бушерон бушерён собрание champagne шампань"
+    },
+    {
+      "id": "ekoland",
+      "name": "Ekoland",
+      "search": "эколанд ekoland"
+    },
+    {
+      "id": "vernelle",
+      "name": "Vernelle",
+      "search": "вернель vernell"
+    },
+    {
+      "id": "more",
+      "name": "Легенда Море",
+      "search": "легенда моря рыбный паштет"
+    },
+    {
+      "id": "africano",
+      "name": "AFRICANO",
+      "search": "африкано кофе"
+    }
+  ],
+  "products": [
+    {
+      "id": "arto-21-169",
+      "brand": "arto",
+      "name": "Печенье овсяное классическое с изюмом",
+      "image": "assets/cookie.png",
+      "model": "cookie",
+      "model3d": {
+        "src": "assets/models/arto-21-169.glb",
+        "orbit": "10deg 81deg 108%",
+        "coverage": "front-back",
+        "reference": "assets/models/cookie-reference.webp",
+        "poster": "assets/model-posters/arto-21-169.webp"
+      }
+    },
+    {
+      "id": "arto-21-068",
+      "brand": "arto",
+      "name": "Печенье овсяное с курагой",
+      "image": "assets/catalog/arto-21-068.webp",
+      "model3d": {
+        "src": "assets/models/arto-21-068.glb",
+        "orbit": "10deg 81deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/arto-21-068.webp"
+      }
+    },
+    {
+      "id": "arto-21-119",
+      "brand": "arto",
+      "name": "Печенье овсяное с кунжутом",
+      "image": "assets/catalog/arto-21-119.webp",
+      "model3d": {
+        "src": "assets/models/arto-21-119.glb",
+        "orbit": "10deg 81deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/arto-21-119.webp"
+      }
+    },
+    {
+      "id": "arto-21-062",
+      "brand": "arto",
+      "name": "Печенье овсяное с кусочками шоколада",
+      "image": "assets/catalog/arto-21-062.webp",
+      "model3d": {
+        "src": "assets/models/arto-21-062.glb",
+        "orbit": "10deg 81deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/arto-21-062.webp"
+      }
+    },
+    {
+      "id": "arto-36-101",
+      "brand": "arto",
+      "name": "Сушка ванильная",
+      "image": "assets/catalog/arto-36-101.webp",
+      "model3d": {
+        "src": "assets/models/arto-36-101.glb",
+        "orbit": "9deg 84deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/arto-36-101.webp"
+      }
+    },
+    {
+      "id": "libella-23-024",
+      "brand": "libella",
+      "name": "Premium Апельсин",
+      "image": "assets/catalog/libella-23-024.webp",
+      "model3d": {
+        "src": "assets/models/libella-23-024.glb",
+        "orbit": "0deg 85deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/libella-23-024.webp"
+      }
+    },
+    {
+      "id": "libella-23-028",
+      "brand": "libella",
+      "name": "Premium Манго - маракуйя",
+      "image": "assets/catalog/libella-23-028.webp",
+      "model3d": {
+        "src": "assets/models/libella-23-028.glb",
+        "orbit": "0deg 85deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/libella-23-028.webp"
+      }
+    },
+    {
+      "id": "libella-23-001",
+      "brand": "libella",
+      "name": "Premium Лимон фреш",
+      "image": "assets/catalog/libella-23-001.webp",
+      "model3d": {
+        "src": "assets/models/libella-23-001.glb",
+        "orbit": "0deg 85deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/libella-23-001.webp"
+      }
+    },
+    {
+      "id": "libella-23-021",
+      "brand": "libella",
+      "name": "Premium Мохито",
+      "image": "assets/catalog/libella-23-021.webp",
+      "model3d": {
+        "src": "assets/models/libella-23-021.glb",
+        "orbit": "0deg 85deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/libella-23-021.webp"
+      }
+    },
+    {
+      "id": "libella-23-030",
+      "brand": "libella",
+      "name": "Premium Мохито - клубника",
+      "image": "assets/catalog/libella-23-030.webp",
+      "model3d": {
+        "src": "assets/models/libella-23-030.glb",
+        "orbit": "0deg 85deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/libella-23-030.webp"
+      }
+    },
+    {
+      "id": "libella-v28-023",
+      "brand": "libella",
+      "name": "Яблоко",
+      "image": "assets/catalog/libella-v28-023.webp",
+      "size": "0,5 л",
+      "model3d": {
+        "src": "assets/models/libella-v28-023.glb",
+        "orbit": "0deg 85deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/libella-v28-023.webp"
+      }
+    },
+    {
+      "id": "libella-v01-027",
+      "brand": "libella",
+      "name": "Мультивитамин",
+      "image": "assets/catalog/libella-v01-027.webp",
+      "model3d": {
+        "src": "assets/models/libella-v01-027.glb",
+        "orbit": "0deg 85deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/libella-v01-027.webp"
+      }
+    },
+    {
+      "id": "libella-v31-020",
+      "brand": "libella",
+      "name": "Classic Буратино",
+      "image": "assets/catalog/libella-v31-020.webp",
+      "size": "2 л",
+      "model3d": {
+        "src": "assets/models/libella-v31-020.glb",
+        "orbit": "0deg 85deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/libella-v31-020.webp"
+      }
+    },
+    {
+      "id": "bucheron-12-001",
+      "brand": "bucheron",
+      "name": "Champagne",
+      "image": "assets/bucheron.png",
+      "model": "chocolate",
+      "description": "Молочный шоколад со вкусом шампанского и взрывной карамелью",
+      "model3d": {
+        "src": "assets/bucheron.glb",
+        "orbit": "20deg 79deg 110%",
+        "coverage": "front-back",
+        "reference": "assets/models/bucheron-reference.webp",
+        "poster": "assets/model-posters/bucheron-12-001.webp"
+      }
+    },
+    {
+      "id": "bucheron-v20-091",
+      "brand": "bucheron",
+      "name": "Cognac 72%",
+      "image": "assets/catalog/bucheron-v20-091.webp",
+      "description": "Тёмный шоколад",
+      "model3d": {
+        "src": "assets/models/bucheron-v20-091.glb",
+        "orbit": "10deg 83deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/bucheron-v20-091.webp"
+      }
+    },
+    {
+      "id": "africano-v20-038",
+      "brand": "africano",
+      "name": "Кофе молотый для турки и кружки",
+      "image": "assets/catalog/africano-v20-038.webp",
+      "model3d": {
+        "src": "assets/models/africano-v20-038.glb",
+        "orbit": "9deg 84deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/africano-v20-038.webp"
+      }
+    },
+    {
+      "id": "more-36-081",
+      "brand": "more",
+      "name": "Паштет с тунцом «Особый»",
+      "image": "assets/catalog/more-36-081.webp",
+      "size": "100 г",
+      "model3d": {
+        "src": "assets/models/more-36-081.glb",
+        "orbit": "0deg 50deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/more-36-081.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-003",
+      "brand": "vladkon",
+      "name": "Иваси натуральная",
+      "image": "assets/catalog/vladkon-36-003.webp",
+      "description": "Сардина тихоокеанская",
+      "model3d": {
+        "src": "assets/models/vladkon-36-003.glb",
+        "orbit": "0deg 65deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-003.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-023",
+      "brand": "vladkon",
+      "name": "Иваси в томатном соусе",
+      "image": "assets/catalog/vladkon-36-023.webp",
+      "description": "Сардина тихоокеанская",
+      "model3d": {
+        "src": "assets/models/vladkon-36-023.glb",
+        "orbit": "0deg 50deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-023.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-015",
+      "brand": "vladkon",
+      "name": "Сардина по-гавайски в томатном соусе с овощным гарниром",
+      "image": "assets/catalog/vladkon-36-015.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-015.glb",
+        "orbit": "0deg 65deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-015.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-012",
+      "brand": "vladkon",
+      "name": "Шпроты в масле",
+      "image": "assets/catalog/vladkon-36-012.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-012.glb",
+        "orbit": "0deg 50deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-012.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-016",
+      "brand": "vladkon",
+      "name": "Килька по-гавайски с овощным гарниром в томатном соусе",
+      "image": "assets/catalog/vladkon-36-016.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-016.glb",
+        "orbit": "0deg 50deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-016.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-019",
+      "brand": "vladkon",
+      "name": "Килька по-мексикански с овощным гарниром в томатном соусе",
+      "image": "assets/catalog/vladkon-36-019.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-019.glb",
+        "orbit": "0deg 50deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-019.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-035",
+      "brand": "vladkon",
+      "name": "Килька обжаренная в томатном соусе",
+      "image": "assets/catalog/vladkon-36-035.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-035.glb",
+        "orbit": "0deg 50deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-035.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-009",
+      "brand": "vladkon",
+      "name": "Тунец по-гавайски с овощами в томатном соусе",
+      "image": "assets/catalog/vladkon-36-009.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-009.glb",
+        "orbit": "0deg 50deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-009.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-028",
+      "brand": "vladkon",
+      "name": "Тунец с фасолью и овощами",
+      "image": "assets/catalog/vladkon-36-028.webp",
+      "size": "160 г",
+      "model3d": {
+        "src": "assets/models/vladkon-36-028.glb",
+        "orbit": "0deg 45deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-028.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-047",
+      "brand": "vladkon",
+      "name": "Тунец с кукурузой и овощами",
+      "image": "assets/catalog/vladkon-36-047.webp",
+      "size": "160 г",
+      "model3d": {
+        "src": "assets/models/vladkon-36-047.glb",
+        "orbit": "0deg 45deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-047.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-037",
+      "brand": "vladkon",
+      "name": "Тунец тушёный",
+      "image": "assets/catalog/vladkon-36-037.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-037.glb",
+        "orbit": "0deg 50deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-037.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-065",
+      "brand": "vladkon",
+      "name": "Тунец натуральный",
+      "image": "assets/catalog/vladkon-36-065.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-065.glb",
+        "orbit": "0deg 50deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-065.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-071",
+      "brand": "vladkon",
+      "name": "Тунец бланшированный в масле",
+      "image": "assets/catalog/vladkon-36-071.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-071.glb",
+        "orbit": "0deg 50deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-071.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-052",
+      "brand": "vladkon",
+      "name": "Тунец «Итальянская кухня»",
+      "image": "assets/catalog/vladkon-36-052.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-052.glb",
+        "orbit": "0deg 45deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-052.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-054",
+      "brand": "vladkon",
+      "name": "Тунец «Тайская кухня»",
+      "image": "assets/catalog/vladkon-36-054.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-054.glb",
+        "orbit": "0deg 45deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-054.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-056",
+      "brand": "vladkon",
+      "name": "Тунец «Португальская кухня»",
+      "image": "assets/catalog/vladkon-36-056.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-056.glb",
+        "orbit": "0deg 45deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-056.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-067",
+      "brand": "vladkon",
+      "name": "Паштет из желтопёрого тунца",
+      "image": "assets/catalog/vladkon-36-067.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-067.glb",
+        "orbit": "0deg 50deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-067.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-069",
+      "brand": "vladkon",
+      "name": "Паштет из лосося «Нежный»",
+      "image": "assets/catalog/vladkon-36-069.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-069.glb",
+        "orbit": "0deg 50deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-069.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-085",
+      "brand": "vladkon",
+      "name": "Лосось по-итальянски с овощами в томатном соусе",
+      "image": "assets/catalog/vladkon-36-085.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-085.glb",
+        "orbit": "0deg 50deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-085.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-049",
+      "brand": "vladkon",
+      "name": "Горбуша натуральная",
+      "image": "assets/catalog/vladkon-36-049.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-049.glb",
+        "orbit": "0deg 50deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-049.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-041",
+      "brand": "vladkon",
+      "name": "Сайра тихоокеанская натуральная",
+      "image": "assets/catalog/vladkon-36-041.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-041.glb",
+        "orbit": "0deg 50deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-041.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-059",
+      "brand": "vladkon",
+      "name": "Сельдь натуральная с добавлением масла",
+      "image": "assets/catalog/vladkon-36-059.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-059.glb",
+        "orbit": "0deg 65deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-059.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-063",
+      "brand": "vladkon",
+      "name": "Скумбрия в томатном соусе с овощным гарниром",
+      "image": "assets/catalog/vladkon-36-063.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-063.glb",
+        "orbit": "0deg 50deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-063.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-078",
+      "brand": "vladkon",
+      "name": "Скумбрия натуральная с добавлением масла",
+      "image": "assets/catalog/vladkon-36-078.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-078.glb",
+        "orbit": "0deg 65deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-078.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-075",
+      "brand": "vladkon",
+      "name": "Кальмар командорский натуральный",
+      "image": "assets/catalog/vladkon-36-075.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-075.glb",
+        "orbit": "0deg 50deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-075.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-030",
+      "brand": "vladkon",
+      "name": "Печень трески натуральная",
+      "image": "assets/catalog/vladkon-36-030.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-030.glb",
+        "orbit": "0deg 50deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-030.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-045",
+      "brand": "vladkon",
+      "name": "Салат из морской капусты «Дальневосточный»",
+      "image": "assets/catalog/vladkon-36-045.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-045.glb",
+        "orbit": "0deg 50deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-045.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-021",
+      "brand": "vladkon",
+      "name": "Конги с тунцом и гречневой крупой",
+      "image": "assets/catalog/vladkon-36-021.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-021.glb",
+        "orbit": "0deg 50deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-021.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-026",
+      "brand": "vladkon",
+      "name": "Конги с тунцом и перловой крупой",
+      "image": "assets/catalog/vladkon-36-026.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-026.glb",
+        "orbit": "0deg 50deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-026.webp"
+      }
+    },
+    {
+      "id": "vladkon-36-043",
+      "brand": "vladkon",
+      "name": "Конги с тунцом и рисом",
+      "image": "assets/catalog/vladkon-36-043.webp",
+      "model3d": {
+        "src": "assets/models/vladkon-36-043.glb",
+        "orbit": "0deg 50deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vladkon-36-043.webp"
+      }
+    },
+    {
+      "id": "proshu-09-014",
+      "brand": "proshu",
+      "name": "Джем черносмородиновый",
+      "image": "assets/catalog/proshu-09-014.webp",
+      "size": "420 г",
+      "model3d": {
+        "src": "assets/models/proshu-09-014.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-014.webp"
+      }
+    },
+    {
+      "id": "proshu-09-123",
+      "brand": "proshu",
+      "name": "Джем клубничный",
+      "image": "assets/catalog/proshu-09-123.webp",
+      "size": "420 г",
+      "model3d": {
+        "src": "assets/models/proshu-09-123.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-123.webp"
+      }
+    },
+    {
+      "id": "proshu-09-156",
+      "brand": "proshu",
+      "name": "Джем черничный",
+      "image": "assets/catalog/proshu-09-156.webp",
+      "size": "420 г",
+      "model3d": {
+        "src": "assets/models/proshu-09-156.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-156.webp"
+      }
+    },
+    {
+      "id": "proshu-09-159",
+      "brand": "proshu",
+      "name": "Джем абрикосовый",
+      "image": "assets/catalog/proshu-09-159.webp",
+      "size": "420 г",
+      "model3d": {
+        "src": "assets/models/proshu-09-159.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-159.webp"
+      }
+    },
+    {
+      "id": "proshu-09-163",
+      "brand": "proshu",
+      "name": "Джем вишнёвый",
+      "image": "assets/catalog/proshu-09-163.webp",
+      "size": "420 г",
+      "model3d": {
+        "src": "assets/models/proshu-09-163.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-163.webp"
+      }
+    },
+    {
+      "id": "proshu-09-167",
+      "brand": "proshu",
+      "name": "Джем клюквенный",
+      "image": "assets/catalog/proshu-09-167.webp",
+      "size": "420 г",
+      "model3d": {
+        "src": "assets/models/proshu-09-167.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-167.webp"
+      }
+    },
+    {
+      "id": "proshu-09-002",
+      "brand": "proshu",
+      "name": "Повидло персиковое",
+      "image": "assets/catalog/proshu-09-002.webp",
+      "model3d": {
+        "src": "assets/models/proshu-09-002.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-002.webp"
+      }
+    },
+    {
+      "id": "proshu-09-129",
+      "brand": "proshu",
+      "name": "Повидло яблочное",
+      "image": "assets/catalog/proshu-09-129.webp",
+      "model3d": {
+        "src": "assets/models/proshu-09-129.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-129.webp"
+      }
+    },
+    {
+      "id": "proshu-09-133",
+      "brand": "proshu",
+      "name": "Повидло клубничное",
+      "image": "assets/catalog/proshu-09-133.webp",
+      "size": "600 г",
+      "model3d": {
+        "src": "assets/models/proshu-09-133.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-133.webp"
+      }
+    },
+    {
+      "id": "proshu-09-137",
+      "brand": "proshu",
+      "name": "Повидло малиновое",
+      "image": "assets/catalog/proshu-09-137.webp",
+      "size": "600 г",
+      "model3d": {
+        "src": "assets/models/proshu-09-137.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-137.webp"
+      }
+    },
+    {
+      "id": "proshu-09-141",
+      "brand": "proshu",
+      "name": "Повидло абрикосовое",
+      "image": "assets/catalog/proshu-09-141.webp",
+      "size": "600 г",
+      "model3d": {
+        "src": "assets/models/proshu-09-141.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-141.webp"
+      }
+    },
+    {
+      "id": "proshu-09-145",
+      "brand": "proshu",
+      "name": "Повидло вишнёвое",
+      "image": "assets/catalog/proshu-09-145.webp",
+      "size": "600 г",
+      "model3d": {
+        "src": "assets/models/proshu-09-145.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-145.webp"
+      }
+    },
+    {
+      "id": "proshu-09-151",
+      "brand": "proshu",
+      "name": "Повидло клюквенное",
+      "image": "assets/catalog/proshu-09-151.webp",
+      "size": "600 г",
+      "model3d": {
+        "src": "assets/models/proshu-09-151.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-151.webp"
+      }
+    },
+    {
+      "id": "proshu-09-075",
+      "brand": "proshu",
+      "name": "Лимон протёртый с сахаром",
+      "image": "assets/catalog/proshu-09-075.webp",
+      "size": "520 г",
+      "model3d": {
+        "src": "assets/models/proshu-09-075.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-075.webp"
+      }
+    },
+    {
+      "id": "proshu-09-079",
+      "brand": "proshu",
+      "name": "Апельсин протёртый с сахаром",
+      "image": "assets/catalog/proshu-09-079.webp",
+      "model3d": {
+        "src": "assets/models/proshu-09-079.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-079.webp"
+      }
+    },
+    {
+      "id": "proshu-09-085",
+      "brand": "proshu",
+      "name": "Черника протёртая с сахаром",
+      "image": "assets/catalog/proshu-09-085.webp",
+      "size": "520 г",
+      "model3d": {
+        "src": "assets/models/proshu-09-085.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-085.webp"
+      }
+    },
+    {
+      "id": "proshu-09-088",
+      "brand": "proshu",
+      "name": "Клубника протёртая с сахаром",
+      "image": "assets/catalog/proshu-09-088.webp",
+      "size": "520 г",
+      "model3d": {
+        "src": "assets/models/proshu-09-088.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-088.webp"
+      }
+    },
+    {
+      "id": "proshu-09-093",
+      "brand": "proshu",
+      "name": "Вишня протёртая с сахаром",
+      "image": "assets/catalog/proshu-09-093.webp",
+      "size": "520 г",
+      "model3d": {
+        "src": "assets/models/proshu-09-093.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-093.webp"
+      }
+    },
+    {
+      "id": "proshu-09-097",
+      "brand": "proshu",
+      "name": "Чёрная смородина протёртая с сахаром",
+      "image": "assets/catalog/proshu-09-097.webp",
+      "size": "520 г",
+      "model3d": {
+        "src": "assets/models/proshu-09-097.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-097.webp"
+      }
+    },
+    {
+      "id": "proshu-09-102",
+      "brand": "proshu",
+      "name": "Облепиха протёртая с сахаром",
+      "image": "assets/catalog/proshu-09-102.webp",
+      "size": "520 г",
+      "model3d": {
+        "src": "assets/models/proshu-09-102.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-102.webp"
+      }
+    },
+    {
+      "id": "proshu-09-106",
+      "brand": "proshu",
+      "name": "Персик протёртый с сахаром",
+      "image": "assets/catalog/proshu-09-106.webp",
+      "size": "520 г",
+      "model3d": {
+        "src": "assets/models/proshu-09-106.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-106.webp"
+      }
+    },
+    {
+      "id": "proshu-09-108",
+      "brand": "proshu",
+      "name": "Клюква протёртая с сахаром",
+      "image": "assets/catalog/proshu-09-108.webp",
+      "size": "520 г",
+      "model3d": {
+        "src": "assets/models/proshu-09-108.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-108.webp"
+      }
+    },
+    {
+      "id": "proshu-09-114",
+      "brand": "proshu",
+      "name": "Брусника протёртая с сахаром",
+      "image": "assets/catalog/proshu-09-114.webp",
+      "size": "520 г",
+      "model3d": {
+        "src": "assets/models/proshu-09-114.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-114.webp"
+      }
+    },
+    {
+      "id": "proshu-09-119",
+      "brand": "proshu",
+      "name": "Абрикос протёртый с сахаром",
+      "image": "assets/catalog/proshu-09-119.webp",
+      "size": "520 г",
+      "model3d": {
+        "src": "assets/models/proshu-09-119.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-119.webp"
+      }
+    },
+    {
+      "id": "proshu-09-187",
+      "brand": "proshu",
+      "name": "Груши половинки в сиропе",
+      "image": "assets/catalog/proshu-09-187.webp",
+      "model3d": {
+        "src": "assets/models/proshu-09-187.glb",
+        "orbit": "0deg 76deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-187.webp"
+      }
+    },
+    {
+      "id": "proshu-09-203",
+      "brand": "proshu",
+      "name": "Персики половинки в сиропе",
+      "image": "assets/catalog/proshu-09-203.webp",
+      "size": "425 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-203.glb",
+        "orbit": "0deg 76deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-203.webp"
+      }
+    },
+    {
+      "id": "proshu-09-207",
+      "brand": "proshu",
+      "name": "Манго ломтики в сиропе",
+      "image": "assets/catalog/proshu-09-207.webp",
+      "model3d": {
+        "src": "assets/models/proshu-09-207.glb",
+        "orbit": "0deg 76deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-207.webp"
+      }
+    },
+    {
+      "id": "proshu-09-171",
+      "brand": "proshu",
+      "name": "Слива вяленая в масле",
+      "image": "assets/catalog/proshu-09-171.webp",
+      "model3d": {
+        "src": "assets/models/proshu-09-171.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-171.webp"
+      }
+    },
+    {
+      "id": "proshu-09-176",
+      "brand": "proshu",
+      "name": "Томаты вяленые в масле",
+      "image": "assets/catalog/proshu-09-176.webp",
+      "size": "200 г",
+      "model3d": {
+        "src": "assets/models/proshu-09-176.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-176.webp"
+      }
+    },
+    {
+      "id": "proshu-09-054",
+      "brand": "proshu",
+      "name": "Томаты маринованные",
+      "image": "assets/catalog/proshu-09-054.webp",
+      "size": "720 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-054.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-054.webp"
+      }
+    },
+    {
+      "id": "proshu-09-059",
+      "brand": "proshu",
+      "name": "Томаты неочищенные в томатном соке",
+      "image": "assets/catalog/proshu-09-059.webp",
+      "size": "720 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-059.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-059.webp"
+      }
+    },
+    {
+      "id": "proshu-09-064",
+      "brand": "proshu",
+      "name": "Лечо натуральное",
+      "image": "assets/catalog/proshu-09-064.webp",
+      "model3d": {
+        "src": "assets/models/proshu-09-064.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-064.webp"
+      }
+    },
+    {
+      "id": "proshu-09-046",
+      "brand": "proshu",
+      "name": "Томатная паста «Экстра»",
+      "image": "assets/catalog/proshu-09-046.webp",
+      "size": "270 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-046.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-046.webp"
+      }
+    },
+    {
+      "id": "proshu-09-281",
+      "brand": "proshu",
+      "name": "Томатная паста «Экстра»",
+      "image": "assets/catalog/proshu-09-281.webp",
+      "size": "1000 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-281.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-281.webp"
+      }
+    },
+    {
+      "id": "proshu-09-212",
+      "brand": "proshu",
+      "name": "Икра из обжаренных кабачков",
+      "image": "assets/catalog/proshu-09-212.webp",
+      "size": "510 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-212.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-212.webp"
+      }
+    },
+    {
+      "id": "proshu-09-179",
+      "brand": "proshu",
+      "name": "Аджика абхазская",
+      "image": "assets/catalog/proshu-09-179.webp",
+      "model3d": {
+        "src": "assets/models/proshu-09-179.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-179.webp"
+      }
+    },
+    {
+      "id": "proshu-09-183",
+      "brand": "proshu",
+      "name": "Горчица зерновая",
+      "image": "assets/catalog/proshu-09-183.webp",
+      "model3d": {
+        "src": "assets/models/proshu-09-183.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-183.webp"
+      }
+    },
+    {
+      "id": "proshu-09-225",
+      "brand": "proshu",
+      "name": "Фасоль белая натуральная",
+      "image": "assets/catalog/proshu-09-225.webp",
+      "size": "425 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-225.glb",
+        "orbit": "0deg 76deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-225.webp"
+      }
+    },
+    {
+      "id": "proshu-09-192",
+      "brand": "proshu",
+      "name": "Фасоль белая в томатном соусе",
+      "image": "assets/catalog/proshu-09-192.webp",
+      "size": "425 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-192.glb",
+        "orbit": "0deg 76deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-192.webp"
+      }
+    },
+    {
+      "id": "proshu-09-200",
+      "brand": "proshu",
+      "name": "Фасоль красная натуральная",
+      "image": "assets/catalog/proshu-09-200.webp",
+      "size": "425 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-200.glb",
+        "orbit": "0deg 76deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-200.webp"
+      }
+    },
+    {
+      "id": "proshu-09-196",
+      "brand": "proshu",
+      "name": "Фасоль красная в томатном соусе",
+      "image": "assets/catalog/proshu-09-196.webp",
+      "size": "425 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-196.glb",
+        "orbit": "0deg 76deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-196.webp"
+      }
+    },
+    {
+      "id": "proshu-09-230",
+      "brand": "proshu",
+      "name": "Горошек зелёный из мозговых сортов",
+      "image": "assets/catalog/proshu-09-230.webp",
+      "model3d": {
+        "src": "assets/models/proshu-09-230.glb",
+        "orbit": "0deg 76deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-230.webp"
+      }
+    },
+    {
+      "id": "proshu-09-233",
+      "brand": "proshu",
+      "name": "Оливки отборные без косточки",
+      "image": "assets/catalog/proshu-09-233.webp",
+      "size": "300 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-233.glb",
+        "orbit": "0deg 76deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-233.webp"
+      }
+    },
+    {
+      "id": "proshu-09-311",
+      "brand": "proshu",
+      "name": "Оливки отборные без косточки",
+      "image": "assets/catalog/proshu-09-311.webp",
+      "size": "3100 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-311.glb",
+        "orbit": "0deg 76deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-311.webp"
+      }
+    },
+    {
+      "id": "proshu-09-239",
+      "brand": "proshu",
+      "name": "Маслины отборные без косточки",
+      "image": "assets/catalog/proshu-09-239.webp",
+      "size": "300 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-239.glb",
+        "orbit": "0deg 76deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-239.webp"
+      }
+    },
+    {
+      "id": "proshu-09-302",
+      "brand": "proshu",
+      "name": "Маслины отборные без косточки",
+      "image": "assets/catalog/proshu-09-302.webp",
+      "size": "3100 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-302.glb",
+        "orbit": "0deg 76deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-302.webp"
+      }
+    },
+    {
+      "id": "proshu-09-243",
+      "brand": "proshu",
+      "name": "Маслины отборные с косточкой",
+      "image": "assets/catalog/proshu-09-243.webp",
+      "size": "300 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-243.glb",
+        "orbit": "0deg 76deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-243.webp"
+      }
+    },
+    {
+      "id": "proshu-09-022",
+      "brand": "proshu",
+      "name": "Шампиньоны маринованные",
+      "image": "assets/catalog/proshu-09-022.webp",
+      "size": "314 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-022.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-022.webp"
+      }
+    },
+    {
+      "id": "proshu-09-295",
+      "brand": "proshu",
+      "name": "Шампиньоны целые мини",
+      "image": "assets/catalog/proshu-09-295.webp",
+      "size": "3100 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-295.glb",
+        "orbit": "0deg 76deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-295.webp"
+      }
+    },
+    {
+      "id": "proshu-09-263",
+      "brand": "proshu",
+      "name": "Шампиньоны резаные",
+      "image": "assets/catalog/proshu-09-263.webp",
+      "description": "В пакете",
+      "model3d": {
+        "src": "assets/models/proshu-09-263.glb",
+        "orbit": "9deg 84deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-263.webp"
+      }
+    },
+    {
+      "id": "proshu-09-025",
+      "brand": "proshu",
+      "name": "Грибной бочонок маринованный",
+      "image": "assets/catalog/proshu-09-025.webp",
+      "size": "580 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-025.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-025.webp"
+      }
+    },
+    {
+      "id": "proshu-36-087",
+      "brand": "proshu",
+      "name": "Грибной бочонок маринованный",
+      "image": "assets/catalog/proshu-36-087.webp",
+      "size": "314 мл",
+      "model3d": {
+        "src": "assets/models/proshu-36-087.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-36-087.webp"
+      }
+    },
+    {
+      "id": "proshu-36-089",
+      "brand": "proshu",
+      "name": "Корнишоны маринованные",
+      "image": "assets/catalog/proshu-36-089.webp",
+      "size": "720 мл",
+      "model3d": {
+        "src": "assets/models/proshu-36-089.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-36-089.webp"
+      }
+    },
+    {
+      "id": "proshu-09-037",
+      "brand": "proshu",
+      "name": "Опята маринованные",
+      "image": "assets/catalog/proshu-09-037.webp",
+      "size": "580 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-037.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-037.webp"
+      }
+    },
+    {
+      "id": "proshu-09-286",
+      "brand": "proshu",
+      "name": "Опята консервированные",
+      "image": "assets/catalog/proshu-09-286.webp",
+      "size": "3100 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-286.glb",
+        "orbit": "0deg 76deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-286.webp"
+      }
+    },
+    {
+      "id": "proshu-09-267",
+      "brand": "proshu",
+      "name": "Опята",
+      "image": "assets/catalog/proshu-09-267.webp",
+      "description": "В пакете",
+      "model3d": {
+        "src": "assets/models/proshu-09-267.glb",
+        "orbit": "9deg 84deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-267.webp"
+      }
+    },
+    {
+      "id": "proshu-09-253",
+      "brand": "proshu",
+      "name": "Маслята маринованные",
+      "image": "assets/catalog/proshu-09-253.webp",
+      "model3d": {
+        "src": "assets/models/proshu-09-253.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-253.webp"
+      }
+    },
+    {
+      "id": "proshu-09-307",
+      "brand": "proshu",
+      "name": "Перец халапеньо резаный",
+      "image": "assets/catalog/proshu-09-307.webp",
+      "size": "3100 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-307.glb",
+        "orbit": "0deg 76deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-307.webp"
+      }
+    },
+    {
+      "id": "proshu-09-259",
+      "brand": "proshu",
+      "name": "Уксусная кислота пищевая 70%",
+      "image": "assets/catalog/proshu-09-259.webp",
+      "model3d": {
+        "src": "assets/models/proshu-09-259.glb",
+        "orbit": "0deg 84deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-259.webp"
+      }
+    },
+    {
+      "id": "proshu-09-246",
+      "brand": "proshu",
+      "name": "Каша рисовая с говядиной",
+      "image": "assets/catalog/proshu-09-246.webp",
+      "size": "325 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-246.glb",
+        "orbit": "0deg 76deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-246.webp"
+      }
+    },
+    {
+      "id": "proshu-09-271",
+      "brand": "proshu",
+      "name": "Каша гречневая с говядиной",
+      "image": "assets/catalog/proshu-09-271.webp",
+      "size": "325 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-271.glb",
+        "orbit": "0deg 76deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-271.webp"
+      }
+    },
+    {
+      "id": "proshu-09-275",
+      "brand": "proshu",
+      "name": "Каша перловая с говядиной «Богатырская»",
+      "image": "assets/catalog/proshu-09-275.webp",
+      "size": "325 мл",
+      "model3d": {
+        "src": "assets/models/proshu-09-275.glb",
+        "orbit": "0deg 76deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/proshu-09-275.webp"
+      }
+    },
+    {
+      "id": "ekoland-09-069",
+      "brand": "ekoland",
+      "name": "Томаты черри маринованные",
+      "image": "assets/catalog/ekoland-09-069.webp",
+      "size": "720 мл",
+      "model3d": {
+        "src": "assets/models/ekoland-09-069.glb",
+        "orbit": "0deg 77deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/ekoland-09-069.webp"
+      }
+    },
+    {
+      "id": "ekoland-09-216",
+      "brand": "ekoland",
+      "name": "Кукуруза сладкая в зёрнах",
+      "image": "assets/catalog/ekoland-09-216.webp",
+      "model3d": {
+        "src": "assets/models/ekoland-09-216.glb",
+        "orbit": "0deg 76deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/ekoland-09-216.webp"
+      }
+    },
+    {
+      "id": "vernelle-09-220",
+      "brand": "vernelle",
+      "name": "Зелёный горошек",
+      "image": "assets/catalog/vernelle-09-220.webp",
+      "model3d": {
+        "src": "assets/models/vernelle-09-220.glb",
+        "orbit": "0deg 76deg 108%",
+        "coverage": "partial",
+        "poster": "assets/model-posters/vernelle-09-220.webp"
+      }
+    }
+  ]
+}
