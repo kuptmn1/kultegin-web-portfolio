@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#16211e">
+  <meta name="description" content="Архитектурная прогулка по BURANA MALL: от общего вида здания до торговых галерей, фудкорта и пространств для отдыха.">
+  <title>BURANA MALL — архитектурная прогулка</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preload" as="image" href="assets/aerial-v2.webp" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#chapters">Перейти к маршруту</a>
+  <main class="tour" id="tour" aria-label="Виртуальная прогулка по BURANA MALL">
+    <div class="stage" id="stage">
+      <div class="frame current"><img id="image-a" src="assets/aerial-v2.webp" fetchpriority="high" alt="Вид с высоты на BURANA MALL, площадь перед входом и окружающий город"></div>
+      <div class="frame next" aria-hidden="true"><img id="image-b" alt=""></div>
+      <div class="shade"></div>
+    </div>
+    <header class="topbar">
+      <a class="brand" href="#start" id="tour-home" aria-label="BURANA MALL — начало прогулки"><svg viewBox="0 0 36 42" fill="none" aria-hidden="true"><path d="M4 39V3h11v13H9v7h6v16H4Zm17 0V3h11v36h-5V23h-6M21 17h11" stroke="currentColor" stroke-width="2.4"/></svg><span>BURANA<span class="brand-sub">MALL</span></span></a>
+      <span class="edition">АРХИТЕКТУРНАЯ ПРОГУЛКА</span>
+      <button class="route-button" id="route-open" aria-haspopup="dialog"><span>Маршрут</span><span class="menu-icon" aria-hidden="true"></span></button>
+    </header>
+    <div class="scene-copy" id="scene-copy">
+      <p class="eyebrow"><span class="tiny-rule"></span><span id="scene-eyebrow">01 / С ВЫСОТЫ</span></p>
+      <h1 id="scene-title">BURANA<br><em>MALL</em></h1>
+      <p class="scene-description" id="scene-description">От первого взгляда — к каждому из пяти этажей.</p>
+      <button class="restart" id="restart" hidden>Пройти маршрут ещё раз <span aria-hidden="true">↗</span></button>
+    </div>
+    <aside class="floor-rail" id="chapters" aria-label="Этажи и зоны"><button data-floor="0" class="active" aria-label="Снаружи: вид с высоты" title="Снаружи">ВИД</button><span></span><button data-floor="1" aria-label="Первый этаж: атриум и базар" title="Первый этаж">01</button><button data-floor="2" aria-label="Второй этаж: торговая галерея" title="Второй этаж">02</button><button data-floor="3" aria-label="Третий этаж: бутики" title="Третий этаж">03</button><button data-floor="4" aria-label="Четвёртый этаж: галереи и отдых" title="Четвёртый этаж">04</button><button data-floor="5" aria-label="Пятый этаж: фудкорт и развлечения" title="Пятый этаж">05</button></aside>
+    <footer class="tour-footer">
+      <div class="scene-navigation"><div class="scene-count"><span id="scene-number">01</span><span class="count-line"></span><span id="scene-total">18</span></div><div class="scene-arrows"><button id="previous" aria-label="Предыдущий ракурс" title="Предыдущий ракурс">←</button><button id="next" aria-label="Следующий ракурс" title="Следующий ракурс">→</button></div></div>
+      <div class="scroll-cue" id="scroll-cue"><span class="mouse" aria-hidden="true"><i></i></span><span>Листайте, чтобы двигаться</span></div>
+      <div class="location"><span id="scene-location">СНАРУЖИ</span><span class="compass" aria-hidden="true">N<span>↑</span></span></div>
+    </footer>
+    <div class="progress-track" aria-hidden="true"><div id="progress-fill"></div></div>
+    <div class="scene-status sr-only" id="scene-status" role="status" aria-live="polite"></div>
+    <div class="asset-notice" id="asset-notice" hidden><span>Кадр не загрузился.</span><button id="asset-retry">Повторить</button></div>
+  </main>
+  <div id="scroll-track" aria-hidden="true"></div>
+  <dialog id="route-dialog" aria-labelledby="route-heading"><div class="dialog-top"><span class="eyebrow">BURANA MALL</span><button id="route-close" aria-label="Закрыть маршрут">Закрыть <span aria-hidden="true">×</span></button></div><h2 id="route-heading">Ваш маршрут</h2><nav id="route-list" aria-label="Сцены прогулки"></nav><p class="concept-note">Презентационная архитектурная концепция. Визуализации показывают возможный облик пространств.</p></dialog>
+  <noscript><div class="no-js">Для просмотра тура включите JavaScript в браузере.</div></noscript>
+  <script src="tour.js?v=2" defer></script>
+</body>
+</html>
