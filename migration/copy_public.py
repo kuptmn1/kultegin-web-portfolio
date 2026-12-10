@@ -10,6 +10,8 @@ import pathlib
 import re
 import shutil
 import sys
+import subprocess
+import tempfile
 import urllib.parse
 import urllib.request
 
@@ -83,6 +85,22 @@ for key, (slug, title, subtitle) in labels.items():
     url = f"{key}/prototype.html" if key == "hero-million" else f"{key}/"
     cards.append(f'<a href="{url}">{html.escape(title)}<span>{html.escape(subtitle)}</span></a>')
     print(f"Verified {key}: {len(results)} files")
+kicb = pathlib.Path("migration/kicb-pages.b64")
+if kicb.is_file():
+    try:
+        media_source = base64.b64decode(kicb.read_bytes(), validate=True)
+        if hashlib.sha256(media_source).hexdigest() != "082ea244d9b658ef2b5197462a46f4e41ff3ec00951cda429b15bb8faba1bde1":
+            raise ValueError("Unexpected KICB source archive")
+        with tempfile.TemporaryDirectory() as scratch:
+            with tarfile.open(fileobj=io.BytesIO(media_source), mode="r:gz") as archive:
+                archive.extractall(scratch, filter="data")
+            builder = pathlib.Path(scratch) / "kicb-pages" / "build.py"
+            subprocess.run([sys.executable, str(builder), str((root / "kicb").resolve())], check=True, timeout=325)
+        cards.append('<a href="kicb/">KICB<span>Интерактивное коммерческое предложение</span></a>')
+        print("Verified KICB static build")
+    except Exception as e:
+        shutil.rmtree(root / "kicb", ignore_errors=True)
+        print(f"::warning::KICB not published: {e}")
 index = root / "index.html"
 index.write_text(index.read_text().replace("</main>", "".join(cards) + "</main>"))
 if not cards:
