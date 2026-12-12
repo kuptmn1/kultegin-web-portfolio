@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'instagram/**'
+      - 'invescore/**'
       - 'portfolio-home.html'
       - '.github/workflows/portfolio-pages.yml'
 permissions:
@@ -45,6 +46,7 @@ jobs:
       - name: Publish the studio homepage and Instagram links
         run: |
           root="$RUNNER_TEMP/portfolio"
+          cp -a invescore "$root/"
           install -Dm644 instagram/index.html "$root/instagram/index.html"
           install -Dm644 portfolio-home.html "$root/index.html"
       - uses: actions/configure-pages@v5
