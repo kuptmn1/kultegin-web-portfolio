@@ -49,6 +49,13 @@ jobs:
           cp -a invescore "$root/"
           install -Dm644 instagram/index.html "$root/instagram/index.html"
           install -Dm644 portfolio-home.html "$root/index.html"
+      - name: Include the standalone enterprise proposal
+        run: |
+          git fetch origin portfolio-files
+          target="$RUNNER_TEMP/portfolio/enterprise-proposal/index.html"
+          mkdir -p "$(dirname "$target")"
+          git show FETCH_HEAD:enterprise-proposal/index.html > "$target"
+          test -s "$target"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
